@@ -1,0 +1,38 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ivory: #faf8f5;
+  --cream: #f2ede6;
+  --blush: #e8d5cb;
+  --rose: #c4967e;
+  --deep-rose: #9e6b54;
+  --bark: #5c3d2e;
+  --text: #2a1f1a;
+  --text-light: #8a7060;
+  --white: #ffffff;
+  --border: rgba(196,150,126,0.2);
+  --border-mid: rgba(196,150,126,0.4);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: var(--ivory);
+  color: var(--text);
+  font-weight: 300;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-14px); }
+}
+
+.page-enter { animation: fadeIn 0.45s ease both; }

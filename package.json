@@ -1,0 +1,22 @@
+{
+  "name": "lumiere-cosmetics",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "convex": "^1.17.0",
+    "@auth/core": "^0.37.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@convex-dev/auth": "^0.0.71"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  }
+}
